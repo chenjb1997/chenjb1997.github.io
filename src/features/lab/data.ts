@@ -174,14 +174,6 @@ const students: { group: LabRole; people: LabPerson[] }[] = [
         highlight: ["ICPC Gold"],
       },
       {
-        name: "Sichen Wang",
-        zhName: "王司晨",
-        period: "Fall 2025 - present",
-        affiliation: "Shenzhen MSU-BIT University",
-        affiliationLabel: "",
-        background: [["UG", "Shenzhen MSU-BIT University"]],
-      },
-      {
         name: "Jianian Chen",
         zhName: "陈嘉年",
         period: "Spring 2027 - present",
@@ -296,7 +288,6 @@ export const labBranches = [
           "Jingtai Chen",
           "Shicheng Xiao",
           "Zihao Xiong",
-          "Sichen Wang",
         ]),
       },
     ],
